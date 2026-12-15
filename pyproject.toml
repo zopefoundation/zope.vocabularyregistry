@@ -9,7 +9,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zope.vocabularyregistry"
-version = "3.1"
+version = "3.2.dev0"
 description = "Utility-based Vocabulary Registry"
 license = "ZPL-2.1"
 classifiers = [
